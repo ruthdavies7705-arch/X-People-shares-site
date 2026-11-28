@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080a0f">
+<title>X People's Shares | Application Portal</title>
+<style>
+:root{--bg:#080a0f;--panel:#10141c;--panel2:#151b25;--line:#28313e;--muted:#9aa5b5;--white:#f4f6fa;--accent:#d8e2f0;--blue:#8fb7ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#1b2637 0,transparent 48%),var(--bg);color:var(--white);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+header{height:76px;border-bottom:1px solid #ffffff17;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,6vw,84px);position:sticky;top:0;background:#080a0feF;backdrop-filter:blur(14px);z-index:2}
+.brand{display:flex;align-items:center;gap:13px;font-size:13px;font-weight:750;letter-spacing:.16em}.logo{font-size:32px;font-weight:300;line-height:1;letter-spacing:-.12em}.status{font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+main{max-width:1040px;margin:0 auto;padding:68px 22px 90px}.eyebrow{color:#a9bdd8;font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(36px,6vw,66px);letter-spacing:-.055em;line-height:1.02;margin:16px 0 16px;max-width:750px;font-weight:600}
+.lead{color:#aab4c2;max-width:620px;font-size:16px;margin-bottom:38px}
+.panel{border:1px solid var(--line);background:linear-gradient(145deg,#121823,#0e1219);border-radius:18px;padding:clamp(20px,4vw,38px);box-shadow:0 24px 90px #0005}
+.steps{display:flex;gap:8px;margin:0 0 30px;flex-wrap:wrap}.step{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#697586;padding:9px 12px;border:1px solid #27303c;border-radius:99px}.step.active{color:#f3f6fb;border-color:#a6b8d1;background:#ffffff0c}
+h2{font-size:23px;letter-spacing:-.025em;margin:0 0 6px}.sub{color:var(--muted);font-size:13px;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.field.full{grid-column:1/-1}label{display:block;font-size:12px;color:#c6ced9;margin-bottom:8px}
+input,select{width:100%;border:1px solid #303b49;background:#0a0e15;color:#f4f6fa;border-radius:9px;padding:14px 13px;font:inherit;outline:none}input:focus,select:focus{border-color:#9ab5dc;box-shadow:0 0 0 3px #8fb7ff18}input::placeholder{color:#596575}
+.actions{display:flex;justify-content:space-between;gap:12px;margin-top:26px;flex-wrap:wrap}.btn{border:1px solid #64748b;background:var(--white);color:#0a0d12;border-radius:8px;padding:13px 20px;font-weight:700;cursor:pointer}.btn.secondary{background:transparent;color:#e5eaf2;border-color:#3a4655}.btn:disabled{opacity:.45;cursor:not-allowed}
+.notice{border:1px solid #38475b;background:#101b2a;color:#bdcbe0;border-radius:10px;padding:13px 15px;font-size:12px;margin:20px 0}
+.hidden{display:none!important}.summary{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}.summary div{background:#0a0e15;border:1px solid #27313e;border-radius:10px;padding:14px}.summary small{display:block;color:var(--muted);margin-bottom:5px}.summary strong{font-size:18px}
+.payment{border:1px solid #47566a;background:#111a27;border-radius:12px;padding:18px;margin:18px 0}.payment h3{margin:0 0 6px}.muted{color:var(--muted);font-size:12px}
+footer{border-top:1px solid #ffffff18;padding:26px 22px;text-align:center;color:#758092;font-size:11px;letter-spacing:.06em}
+@media(max-width:650px){.grid,.summary{grid-template-columns:1fr}.field.full{grid-column:auto}main{padding-top:46px}.status{display:none}}
+</style>
+</head>
+<body>
+<header><div class="brand"><span class="logo">X</span><span>PEOPLE'S SHARES</span></div><div class="status">Application portal</div></header>
+<main>
+<div class="eyebrow">Independent application portal</div>
+<h1>Build your next opportunity.</h1>
+<p class="lead">Submit your details to begin an application with X People's Shares. Complete each stage to review your application information.</p>
+<section class="panel">
+<div class="steps"><span class="step active" id="s1">01&nbsp; Details</span><span class="step" id="s2">02&nbsp; Verification</span><span class="step" id="s3">03&nbsp; Household</span><span class="step" id="s4">04&nbsp; Review</span></div>
+<form id="application">
+<div id="stage1">
+<h2>Applicant details</h2><p class="sub">Enter your contact and residence information.</p>
+<div class="grid">
+<div class="field full"><label for="name">Full legal name</label><input id="name" name="name" autocomplete="name" required placeholder="Your full name"></div>
+<div class="field"><label for="dob">Date of birth</label><input id="dob" name="dob" type="date" required></div>
+<div class="field"><label for="country">Country of residence</label><input id="country" name="country" autocomplete="country-name" required placeholder="Country"></div>
+<div class="field"><label for="state">State / Province</label><input id="state" name="state" required placeholder="State or province"></div>
+<div class="field"><label for="city">City</label><input id="city" name="city" required placeholder="City"></div>
+<div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="+ country code"></div>
+<div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+</div>
+<div class="notice">This preview does not transmit or store your information. A secure backend, privacy notice and real email verification must be configured before accepting live applications.</div>
+<div class="actions"><span></span><button class="btn" type="button" id="toVerify">Continue</button></div>
+</div>
+<div id="stage2" class="hidden">
+<h2>Email verification</h2><p class="sub">A seven-digit verification step is required before continuing.</p>
+<div class="notice">Demo mode: this preview cannot send email or issue a secure verification code. Real verification must be connected to an email or SMS provider on the server.</div>
+<label for="code">Seven-digit verification code</label><input id="code" inputmode="numeric" maxlength="7" pattern="[0-9]{7}" placeholder="Enter 7-digit code">
+<div class="actions"><button class="btn secondary" type="button" data-back="1">Back</button><button class="btn" type="button" id="toHouse">Continue</button></div>
+</div>
+<div id="stage3" class="hidden">
+<h2>Household information</h2><p class="sub">Add the household number and annual spending estimate.</p>
+<div class="grid">
+<div class="field"><label for="household">Household number</label><input id="household" type="number" min="1" step="1" required placeholder="Number of people"></div>
+<div class="field"><label for="spending">Annual spending (USD)</label><input id="spending" type="number" min="0" max="100000000" step="1" required placeholder="Maximum $100,000,000"></div>
+</div>
+<div class="notice">Maximum annual spending entry: US$100,000,000. This is an application estimate, not a promise of investment returns or eligibility.</div>
+<div class="actions"><button class="btn secondary" type="button" data-back="2">Back</button><button class="btn" type="button" id="toReview">Review application</button></div>
+</div>
+<div id="stage4" class="hidden">
+<h2>Review your application</h2><p class="sub">Check the information entered in this preview.</p>
+<div class="summary" id="summary"></div>
+<div class="payment"><h3>Bitcoin payment option</h3><p class="muted">Bitcoin is shown as a possible payment method only. No wallet address, payment request or transfer is configured in this preview. Any fee must be legitimate, disclosed in advance, and supported by written refund terms.</p><strong>Payment status: Not configured</strong></div>
+<div class="notice">Preview only — selecting Continue does not submit your information, create an account, or request payment. Connect a secure backend and confirm legal, privacy and fee disclosures before launch.</div>
+<div class="actions"><button class="btn secondary" type="button" data-back="3">Back</button><button class="btn" type="button" id="finish">Finish preview</button></div>
+</div>
+<div id="done" class="hidden"><h2>Preview completed</h2><p class="sub">The application flow has been demonstrated. No information was sent or saved.</p><button class="btn secondary" type="button" onclick="location.reload()">Start again</button></div>
+</form>
+</section>
+</main>
+<footer>X PEOPLE'S SHARES &nbsp;·&nbsp; INDEPENDENT WEBSITE CONCEPT &nbsp;·&nbsp; NOT AFFILIATED WITH SPACEX OR X CORP.</footer>
+<script>
+const stages=[1,2,3,4];
+function show(n){stages.forEach(i=>{document.getElementById('stage'+i).classList.toggle('hidden',i!==n);document.getElementById('s'+i).classList.toggle('active',i===n)});document.getElementById('done').classList.add('hidden');}
+document.getElementById('toVerify').onclick=()=>{if(document.getElementById('application').reportValidity())show(2)};
+document.getElementById('toHouse').onclick=()=>{const c=document.getElementById('code');if(!/^\d{7}$/.test(c.value)){c.setCustomValidity('Enter exactly seven digits. In this preview, no real code is issued.');c.reportValidity();c.setCustomValidity('');return;}show(3)};
+document.getElementById('toReview').onclick=()=>{const h=document.getElementById('household'),s=document.getElementById('spending');if(!h.reportValidity()||!s.reportValidity())return;if(Number(s.value)>100000000){s.setCustomValidity('Maximum is $100,000,000.');s.reportValidity();s.setCustomValidity('');return;}const vals=[['Name',document.getElementById('name').value],['Date of birth',document.getElementById('dob').value],['Country',document.getElementById('country').value],['State',document.getElementById('state').value],['City',document.getElementById('city').value],['Phone',document.getElementById('phone').value],['Email',document.getElementById('email').value],['Household number',h.value],['Annual spending','US$'+Number(s.value).toLocaleString('en-US')]];document.getElementById('summary').innerHTML=vals.map(([k,v])=>`<div><small>${k}</small><strong>${String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}</strong></div>`).join('');show(4)};
+document.querySelectorAll('[data-back]').forEach(b=>b.onclick=()=>show(Number(b.dataset.back)));
+document.getElementById('finish').onclick=()=>{stages.forEach(i=>document.getElementById('stage'+i).classList.add('hidden'));document.getElementById('done').classList.remove('hidden');document.querySelectorAll('.step').forEach(x=>x.classList.remove('active'))};
+</script>
+</body></html>
